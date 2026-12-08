@@ -25,3 +25,17 @@ Python, pandas, scikit-learn, Streamlit
 
 ## Status
 - [x] Step 1: Project setup
+
+## Dataset
+Simulated hourly readings for 20 pipes over 90 days (not real sensor data).
+
+| Column | Meaning |
+|---|---|
+| timestamp | Date and hour of the reading |
+| pipe_id | Pipe number |
+| zone | City zone |
+| material | Pipe material |
+| pipe_age | Age in years |
+| pressure_bar | Water pressure in bar (some values missing) |
+| flow_lps | Flow in litres per second |
+| leak | 1 = leak, 0 = normal |
